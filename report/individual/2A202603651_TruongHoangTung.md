@@ -8,7 +8,7 @@
 - MSSV: 2A202603651
 - Lớp: K5-L3L4-Track2-DAY19
 - Repo bài nộp: https://github.com/Dobit25/K5-L3L4-Track2-DAY19-TruongHoangTung-2A202603651-Lakehouse-AI-Data
-- Commit được nộp: 368142d38fc48925e9451b79d4dfcf76d32400d2
+- Commit được nộp: `660c714f2c90df44120006431effd9a5d8fac615`; `4daa9c7104cb501280d7e307bd4b8291c2b529fd`
 - Python, hệ điều hành và phiên bản dependency thực tế: Python 3.12.14, Windows, NumPy 2.0.2 và pytest 8.4.2.
 
 ## 2. Tóm tắt cách làm
